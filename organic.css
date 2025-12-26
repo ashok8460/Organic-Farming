@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+}
+/* home */
+.home{
+    height: 100vh;
+    width: 100%;
+    background-color: cornflowerblue;
+    background: url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/slides/slide.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.home>header{
+    height: 35%;
+    width: 100%;
+    /* background-color: aliceblue; */
+}
+section>header{
+    background-color: rgba(78, 78, 78, 0.352);
+    backdrop-filter: blur(3px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header>.header-item{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+section>nav{
+    height: 65%;
+    width: 100%;
+    background-color: limegreen;
+}
+nav>.nav-items{
+    width: 50%;
+    /* background-color: aliceblue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    a:hover{
+        transform: scale(1.1);
+        transform: all 0.3s ease-in-out;
+        /* .bi:not(.bi:nth-child(5)){
+
+        } */
+    }
+    /* nav a:hover{
+        transform: rotate(90deg);
+    } */
+}
+.bi{
+    display: inline-block;
+}
+nav a:hover:not(a:nth-child(5)) .bi{
+    transform: rotate(180deg);
+    transition: all 0.5s ease;
+}
+.product{
+    min-height: 100vh;
+    max-width: 100%;
+}
+.product-program{
+    background-color: aliceblue;
+}
+.featured-product{
+    background-color: white;
+}
+.product-bestseller{
+    background-color: white;
+}
+/* Recent Blogs */
+.recentblogs{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.recentblogs>.allBlogs{
+    height: 80%;
+    
+}
